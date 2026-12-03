@@ -57,6 +57,11 @@ Para ejecutar este laboratorio, sigue los pasos a continuación:
    ```bash
    kathara lclean
    ```
+
+   **Reiniciar simulación**
+   ```bash
+   kathara lrestart
+   ```
 ## 🧪 Pruebas de Conectividad (Verificación)
 
 Una vez que el laboratorio esté iniciado, puedes validar que el enrutamiento y el direccionamiento son correctos ejecutando los siguientes comandos en las terminales de los nodos:
